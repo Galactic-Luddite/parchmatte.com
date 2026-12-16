@@ -72,9 +72,9 @@ class SiteIconTests(unittest.TestCase):
     def test_approved_assets_and_all_advertised_dimensions(self):
         receipt = json.loads((ROOT / "docs/site-icons.json").read_text())
         self.assertEqual(receipt["approved_source_sha256"],
-                         "34a9b62dc6c85b5c441cd7fa12ceebe160ac566d7bcd304400ed18625c68216c")
-        self.assertEqual(receipt["approved_master_sha256"],
-                         "6b2389d6603ae0f7cca390e97e6f84a299e35fa8b389826d2cd96c8350c643c2")
+                         "c6063891a2884eb74b951643e6de82f11c5f378f77066125940360cdb8cc6a9e")
+        self.assertEqual((receipt["artwork"], receipt["target_release"], receipt["build"]),
+                         ("A3 Teal", "1.3.2", 34))
         self.assertEqual(set(receipt["assets"]), set(ASSET_SIZES))
         robots = RobotFileParser()
         robots.parse((ROOT / "robots.txt").read_text().splitlines())
