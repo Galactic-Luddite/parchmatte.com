@@ -1,30 +1,34 @@
-# Homepage media
+# Homepage media for 1.3.2
 
-The homepage shows nine genuine Parchmatte 1.2.2 captures. Page headings,
-captions and labels are real HTML; the images hold only the product.
+The nine images below have smaller WebP copies for narrow screens. The
+[media inventory](homepage-media.json) records hashes, native source builds,
+sizes and crop settings. The top-level build identifies the release candidate.
+The [icon receipt](site-icons.json) covers the build 34 artwork.
 
-Rules:
-
-- Every image is a 3:2 crop in the same CSS frame. Each ships at its original crop
-  size (never enlarged) plus a smaller copy for phones (600x400, or 480x320 for the
-  texture close-ups) via `srcset`, all listed in [homepage-media.json](homepage-media.json).
-- Sources are crops of the uploaded 2880x1800 App Store screenshots (panels only,
-  without their headlines, labels or leaf art) and one native menu capture from the
-  installed 1.2.2 build. Crop boxes are in each receipt entry's `transformation`.
-- Cropped and, for the phone copies, resized with macOS `sips`, then encoded as WebP
-  quality 90 with `cwebp -q 90 -metadata none`. In a side-by-side at 1:1 the grain
-  matches the exact PNG. Nothing is retouched, redrawn or retyped. Captions must match
-  the settings shown.
-- The hero slider is plain HTML/CSS with a short inline script: a hidden range input
-  keeps it keyboard accessible, and mouse or a sideways finger drag moves the divider.
-
-| Files | Shows |
+| Files | Source and use |
 | --- | --- |
-| `home-plain`, `home-velvet` | the same document without paper and with Velvet (hero slider) |
-| `window-woven`, `window-velvet` | two Preview windows with their own textures |
-| `texture-velvet`, `texture-woven`, `texture-denim` | matching close-ups |
-| `light-candlelight` | warm Candlelight Page Light, bottom right |
-| `menu-textures` | the native Texture menu with Velvet selected |
+| `paper-off`, `paper-stucco` | Build 33 Retina captures of the same document. Stucco uses 42% strength and 20% softness with Page Light off. |
+| `window-woven`, `window-velvet` | Separate Preview windows from the existing Store artwork. |
+| `texture-woven`, `texture-denim` | Detail crops of the existing texture comparison. |
+| `light-candlelight` | Candlelight at bottom right from the existing Store artwork. |
+| `texture-picker` | Build 33 Texture menu with Stucco selected, also shown in the guide. |
+| `clear-menu` | Build 33 App & Workspace controls with Keep Menu Bar Clear enabled. |
 
-The older images (`01-overview.png` and the other numbered files) remain in
-`images/shots/` unused; their receipts are in git history.
+The document crops are 3:2. The native controls retain their own proportions.
+The new images use WebP quality 90 and omit metadata. The menu screenshots
+show configuration. Whole-screen paper was off while the controls were open.
+The comparison uses a range input for keyboard access and supports pointer
+and horizontal touch dragging. The full-size links work without scripting.
+
+The earlier Velvet slider, Velvet close-up and nine-texture picker remain in
+the inventory for reference.
+
+## Release 1.3.2 (35)
+
+The source comparison between builds 34 and 35 showed only tracking, Dock
+restore and build-number changes in app sources. The approved icon and
+texture controls are unchanged. The capture build on each image is preserved.
+
+The 1200 × 630 social preview at `images/parchmatte-stucco.jpg` pairs
+the teal icon with the homepage’s Original and Stucco images. The previous
+`images/og.jpg` remains intact for the historical Build 6 receipt.

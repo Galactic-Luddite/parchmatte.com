@@ -1,5 +1,5 @@
 {
-  "build": "1.3 (31)",
+  "build": "1.3.2 (35)",
   "images": {
     "home-plain.webp": {
       "build": "1.2.2 (29)",
@@ -198,6 +198,94 @@
       "description": "Texture pop-up in the 1.3 controls panel, from the native build 31 capture F7-texture-popup",
       "transformation": "Texture pop-up from the clean native 1.3 (31) capture F7-texture-popup: cropped to 1602x1068 at x=2290, y=40, resized to 600x400 with sips, then encoded as WebP quality 90 with cwebp (-metadata none). No retouch or text change.",
       "source_sha256": "42a3f2ed6641a70ce7ae4df9e476091b06b54b3b14c559fe722b2f3fd8a35266"
+    },
+    "paper-off.webp": {
+      "build": "1.3.2 (33)",
+      "blob_sha256": "392a1a595607c2d35843e50205a7fd6e8fc87db99a5cdd0662bf9333e1a4c67f",
+      "bytes": 41474,
+      "width": 1440,
+      "height": 960,
+      "format": "webp",
+      "description": "Botanical document with whole-screen paper off",
+      "transformation": "Retina Store build 33 audit capture. cwebp -quiet -metadata none -q 90 -resize 1440 960",
+      "source_sha256": "935acd927f6d509a13c1d872380b081b9d9681ca1fec7e1e0c5b8a195776d391"
+    },
+    "paper-off-600.webp": {
+      "build": "1.3.2 (33)",
+      "blob_sha256": "58567df47e5671b8c208ea921e0d270a003297fcea0543c2dd3793d3647c99f4",
+      "bytes": 14502,
+      "width": 600,
+      "height": 400,
+      "format": "webp",
+      "description": "Botanical document with whole-screen paper off",
+      "transformation": "Retina Store build 33 audit capture. cwebp -quiet -metadata none -q 90 -resize 600 400",
+      "source_sha256": "935acd927f6d509a13c1d872380b081b9d9681ca1fec7e1e0c5b8a195776d391"
+    },
+    "paper-stucco.webp": {
+      "build": "1.3.2 (33)",
+      "blob_sha256": "f354c138fee22326222770c43027f0dda9fd7896ffb8c2e4a4a42edad7e24088",
+      "bytes": 183984,
+      "width": 1440,
+      "height": 960,
+      "format": "webp",
+      "description": "Same document with Stucco at 42% and softness at 20%",
+      "transformation": "Retina Store build 33 audit capture. cwebp -quiet -metadata none -q 90 -resize 1440 960",
+      "source_sha256": "d2d5b443509f49a71d46907af0e820a405bf527586d93f1c23fc4a24f105ea7d"
+    },
+    "paper-stucco-600.webp": {
+      "build": "1.3.2 (33)",
+      "blob_sha256": "87b458977b00a70525a14c1fb06edc8455aa0f294b866dcdbe0201d6632b5a51",
+      "bytes": 49430,
+      "width": 600,
+      "height": 400,
+      "format": "webp",
+      "description": "Same document with Stucco at 42% and softness at 20%",
+      "transformation": "Retina Store build 33 audit capture. cwebp -quiet -metadata none -q 90 -resize 600 400",
+      "source_sha256": "d2d5b443509f49a71d46907af0e820a405bf527586d93f1c23fc4a24f105ea7d"
+    },
+    "texture-picker.webp": {
+      "build": "1.3.2 (33)",
+      "blob_sha256": "ae5e3bfd7cc8a0e6755496cdf953912bfbad1acdf3848cda1c9d476ceacc70ac",
+      "bytes": 32950,
+      "width": 640,
+      "height": 1024,
+      "format": "webp",
+      "description": "Texture menu with Stucco selected",
+      "transformation": "Retina Store build 33 audit capture. cwebp -quiet -metadata none -q 90 -crop 2408 0 640 1024",
+      "source_sha256": "1017f19ef529b6e5467b48cee0ab7f01455d366c5244dc9d263fba473535b00f"
+    },
+    "texture-picker-600.webp": {
+      "build": "1.3.2 (33)",
+      "blob_sha256": "11d8df975920c8acf96a1f328e1923345f8f277ebd626c497061aa6c92ce3625",
+      "bytes": 30082,
+      "width": 600,
+      "height": 960,
+      "format": "webp",
+      "description": "Texture menu with Stucco selected",
+      "transformation": "Retina Store build 33 audit capture. cwebp -quiet -metadata none -q 90 -crop 2408 0 640 1024 -resize 600 960",
+      "source_sha256": "1017f19ef529b6e5467b48cee0ab7f01455d366c5244dc9d263fba473535b00f"
+    },
+    "clear-menu.webp": {
+      "build": "1.3.2 (33)",
+      "blob_sha256": "2365d9565aa875bebf64e94566056c908de02a9a22708bfef8bc01f734829a1e",
+      "bytes": 61554,
+      "width": 1152,
+      "height": 988,
+      "format": "webp",
+      "description": "Keep Menu Bar Clear enabled in App & Workspace",
+      "transformation": "Retina Store build 33 audit capture. cwebp -quiet -metadata none -q 90 -crop 2154 10 1152 988",
+      "source_sha256": "c7d7f92972cfd8283af76a95f43c012b3c678c591479ed3e0fd68a2d5bf640aa"
+    },
+    "clear-menu-600.webp": {
+      "build": "1.3.2 (33)",
+      "blob_sha256": "d4927fd13db035b26b078bff81bfdcdc1caadbd89f28a139ab188f184f30bf30",
+      "bytes": 27300,
+      "width": 600,
+      "height": 515,
+      "format": "webp",
+      "description": "Keep Menu Bar Clear enabled in App & Workspace",
+      "transformation": "Retina Store build 33 audit capture. cwebp -quiet -metadata none -q 90 -crop 2154 10 1152 988 -resize 600 515",
+      "source_sha256": "c7d7f92972cfd8283af76a95f43c012b3c678c591479ed3e0fd68a2d5bf640aa"
     }
   },
   "method": "Each homepage image is a crop of a genuine Parchmatte 1.2.2 (29) capture: panels cut from the uploaded App Store screenshots (headlines, labels and decoration left out), plus one native menu capture. Each ships at its original crop size (never enlarged) and a smaller copy for phones, encoded as WebP quality 90. source_sha256 is the exact source file. Nothing retouched or retyped."
