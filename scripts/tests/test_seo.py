@@ -19,7 +19,7 @@ PAGES = {
 }
 MIN_LASTMOD = {
     "/": date(2026, 11, 14),
-    "/compare/": date(2026, 11, 14),
+    "/compare/": date(2026, 12, 24),
     "/guides/paper-texture-on-mac/": date(2026, 11, 14),
 }
 
