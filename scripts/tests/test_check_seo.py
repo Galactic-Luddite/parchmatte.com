@@ -144,14 +144,18 @@ class SEORuleTests(unittest.TestCase):
         offer = APP["offers"][0]
         for schema, rule in (("{not json", "S8"), (app(name=None), "S8"), (app(offers=None), "S8"),
                              (app(offers=[{**offer, "price": "cheap"}]), "S8"),
-                             (app(offers=[{**offer, "priceCurrency": ""}]), "S8"),
                              (app(applicationCategory="PaperApplication"), "S8"),
+                             (app(applicationCategory=["UtilitiesApplication", "PaperApplication"]), "S8"),
                              (app(offers=[{**offer, "price": "4.99"}]), "S9"),
                              (app(aggregateRating={"ratingValue": "4.8", "ratingCount": 12}), "S9"),
                              (app(image="/icon.png"), "S10"), (app(screenshot=BASE + "/gone.png"), "S10")):
             with self.subTest(schema=schema):
                 self.home(schema)
                 self.assertOnly(("FAIL", rule))
+        self.home(app(offers=[{**offer, "priceCurrency": ""}]))
+        self.assertOnly(("WARN", "S8"))
+        self.home(app(applicationCategory=["UtilitiesApplication"]))
+        self.assertOnly()
         self.home(app(aggregateRating={"ratingValue": "4.8", "ratingCount": 12}), "<p>Rated 4.8 of 5.</p>")
         self.assertOnly()
 

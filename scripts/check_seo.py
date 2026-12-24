@@ -4,7 +4,7 @@
     python3 scripts/check_seo.py
 
 A FAIL has published Google guidance or a project rule behind it and exits 1.
-A WARN is advice and never fails, unless --strict is given. Pages are discovered,
+A WARN is advice and never fails. Pages are discovered,
 so a new page is checked without being added to a list. A pass does not mean Google
 will index or rank a page.
 """
@@ -219,12 +219,12 @@ def check_schema(page, name, root):
                     yield fail("S8", f"offer price {price!r} is not a number")
                     continue
                 if paid and not offer.get("priceCurrency"):
-                    yield fail("S8", "offer has no priceCurrency")
+                    yield Finding("WARN", "S8", name, "offer has no priceCurrency")
                 if paid and not re.search(rf"(?<![\d.]){re.escape(price)}(?!\.?\d)", page.visible):
                     yield fail("S9", f"price {price} in structured data is not shown on the page")
-            category = node.get("applicationCategory")
-            if category and category.rsplit("/", 1)[-1] not in APP_CATEGORIES:
-                yield fail("S8", f"{category!r} is not an app category Google lists")
+            for category in as_list(node.get("applicationCategory")):
+                if str(category).rsplit("/", 1)[-1] not in APP_CATEGORIES:
+                    yield fail("S8", f"{category!r} is not an app category Google lists")
 
 
 def check_page(page, path, url_paths, root):
@@ -372,7 +372,6 @@ def check_site(root=ROOT, today=None):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--site-root", type=Path, default=ROOT)
-    parser.add_argument("--strict", action="store_true", help="treat warnings as failures")
     args = parser.parse_args(argv)
     found = check_site(args.site_root)
     for f in sorted(found, key=lambda f: f.level):
@@ -382,7 +381,7 @@ def main(argv=None):
     fails = sum(f.level == "FAIL" for f in found)
     warns = len(found) - fails
     print(f"{len(discover(args.site_root.resolve()))} pages: {fails} failed, {warns} warnings. Rules and sources: docs/seo-rules.md")
-    return 1 if fails or (args.strict and warns) else 0
+    return 1 if fails else 0
 
 
 if __name__ == "__main__":

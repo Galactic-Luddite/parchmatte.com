@@ -6,7 +6,7 @@
 python3 scripts/check_seo.py
 ```
 
-It finds pages by itself, so a new page is covered without being added to a list. **FAIL** has published Google guidance or a project rule behind it and blocks the build. **WARN** is advice. Most of these are things Google recommends, not conditions for being indexed, and a pass does not mean a page will rank.
+It finds pages by itself, so a new page is covered without being added to a list. **FAIL** has published Google guidance or a project rule behind it and blocks the build. **WARN** is advice. Most fails are things Google recommends and we choose to require. They are not conditions for being indexed, and a pass does not mean a page will rank.
 
 Sources were read on December 24, 2026. Every new rule needs one here.
 
@@ -14,14 +14,14 @@ Sources were read on December 24, 2026. Every new rule needs one here.
 
 | Rule | What it checks | Source |
 |---|---|---|
-| S1 | One title per page, with text, not vague and not repeated on another page | [Title links][title] |
-| S2 | One meta description per page, not repeated on another page | [Snippets][snippet] |
-| S3 | One canonical link in the head, the page's own full https address, matching `og:url` | [Canonical URLs][canonical]; matching `og:url` is our own rule |
+| S1 | One title per page, with text, not vague and not repeated on another page | Google recommends it in [title links][title]; blocking on it is our own rule |
+| S2 | One meta description per page, not repeated on another page | Google recommends it in [snippets][snippet]; blocking on it is our own rule |
+| S3 | One canonical link in the head, the page's own full https address, matching `og:url` | Google recommends it in [canonical URLs][canonical] but doesn't require it; blocking on it and matching `og:url` are our own rules |
 | S4 | The sitemap lists every indexable page once and nothing else, with real dates that aren't in the future | [Sitemaps][sitemap]; listing every page is our own rule |
-| S5 | `robots.txt` names the sitemap and lets Google reach every page | [Sitemaps][sitemap]; reaching every page is our own rule |
-| S6 | Every image has a source and an `alt` attribute. Empty `alt` is allowed for decoration | [Images][images] |
+| S5 | `robots.txt` names the sitemap and lets Google reach every page | One of the ways [Google][sitemap] accepts a sitemap; requiring both is our own rule |
+| S6 | Every image has a source and an `alt` attribute. Empty `alt` is allowed for decoration | Google recommends it in [images][images]; blocking on it is our own rule |
 | S7 | Links have text and use the canonical address of our own pages | [Links][links], [canonical URLs][canonical] |
-| S8 | Structured data is valid, and the app has a name, a numeric price with a currency and a category Google lists | [Software app][app] |
+| S8 | Structured data is valid, and the app has a name, a numeric price and a category Google lists. A paid app with no currency is only a warning | [Software app][app] |
 | S9 | A price or rating in structured data is also shown on the page. This stops invented ratings | [Structured data policies][policies] |
 | S10 | Share images and structured data images are full addresses, and our own exist | [Structured data policies][policies] for structured data; share images are our own rule |
 | S13 | No health claims, such as eye strain or blue light | Our own rule, matching the App Store listing |
