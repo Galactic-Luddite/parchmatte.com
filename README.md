@@ -77,8 +77,9 @@ the check only covers text it can recognize.
 
 ## Publishing
 
-Before publishing, run `python3 scripts/verify_site.py` and
-`python3 -m unittest discover -s scripts/tests -v`. The first command checks
+Before publishing, run `python3 scripts/check_seo.py`, which checks the search rules
+in `docs/seo-rules.md`, then `python3 scripts/verify_site.py` and
+`python3 -m unittest discover -s scripts/tests -v`. The second command checks
 the current screenshot file hashes and PNG/WebP dimensions plus local references on
 the five live pages. GitHub Actions runs these checks and the historical
 Build 6 site-image receipt check on pull requests and pushes to `main` or
