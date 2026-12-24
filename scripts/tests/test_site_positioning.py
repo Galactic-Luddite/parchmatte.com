@@ -91,7 +91,7 @@ class SitePositioningTests(unittest.TestCase):
             self.assertIn('href="/compare/">Compare</a>', source)
             self.assertIn('href="/terms/">Terms</a>', source)
         source = (ROOT / "compare/index.html").read_text()
-        for product in ("Parchmatte", "Paperman", "PaperScreen", "Deckle", "Night Shift", "f.lux"):
+        for product in ("Parchmatte", "Paperman", "PaperScreen", "FibreScreen", "PaperDisplay", "Deckle", "Night Shift", "f.lux"):
             self.assertIn("<h3>" + product + "</h3>", source)
         self.assertIn("Vendor-described features; not independently tested", source)
         self.assertNotIn('class="yes"', source)

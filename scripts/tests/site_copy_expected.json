@@ -130,8 +130,8 @@
     },
     {
       "file": "compare/index.html",
-      "title_after": "Compare Mac Paper Screen Apps and Tints | Parchmatte",
-      "description_after": "Compare paper texture overlays and screen-tint tools for Mac. Explore Parchmatte's window controls, adjustable grain and optional Page Light.",
+      "title_after": "Paperman Alternatives for Mac: Paper Texture Apps Compared",
+      "description_after": "Compare Paperman with five other Mac paper texture apps: Parchmatte, PaperScreen, FibreScreen, PaperDisplay and Deckle. See coverage, light, schedules and price.",
       "fields": [
         "description",
         "og:description",
@@ -142,7 +142,7 @@
   "protected": {
     "index.html": "4e71593f846a948af99d6c00965afa7df5c0e4e8f0569a811d2eaee3a04a335c",
     "guides/paper-texture-on-mac/index.html": "51e905ec3b71b400afb5380864a32e455e547461c946902594ffaf0087d6270d",
-    "compare/index.html": "fb7377cc1c27c3a71f3e9ef281c73c3a860e5584983baad9d2b9b2bd396f18d6"
+    "compare/index.html": "f26c8a856784a3b995618e9b5dd7f7f0fc65b2620f71466a169713ce2e6b0e3e"
   },
   "receipts": {
     "release/site-version.json": "a4e801e8a983c03e79d69bb4758bf427d2fb88eb89cab083eebb4977a3b63339",

@@ -1,5 +1,15 @@
 # Website wording and search checks
 
+## Comparison page, December 24, 2026
+
+The page now targets people looking for an alternative to Paperman. Search Console showed it 88 times for 1 click between September 28 and December 22, at an average position of 13.9. Every search term Google revealed for the page named Paperman, but those account for only 6 of the 88 impressions.
+
+Features come from each maker's own page or Mac App Store description, read December 24: [Paperman](https://paperman.cc/), [PaperScreen](https://paperscreen.app/), [FibreScreen](https://www.mukoai.com/apps/fibrescreen/), [PaperDisplay](https://whimwild.com/paperdisplay) and [Deckle](https://github.com/Kelvanic/deckle). Prices come from the US Mac App Store the same day, except Deckle, whose project page says it is free. These are vendor-described features, not hands-on tests. No superiority, health or performance claim is made. The page reports Paperman's own notice about full screen and makes no matching claim for Parchmatte.
+
+This replaces the comparison-page statements below, including the omission of prices and PaperDisplay.
+
+## Site check, October 14, 2026
+
 Checked October 14, 2026. Local candidate; publication and Google result adoption are separate checks.
 
 The homepage describes the current Mac App Store product: paper texture over one window or the whole screen, with optional Page Light. The title, description, social text and visible introduction agree. WebSite structured data identifies Parchmatte; SoftwareApplication retains one USD 2.99 Store offer and version 1.1. FAQ content remains visible without FAQPage markup. Four self-canonical pages, shared navigation, support email, crawl allowance and sitemap remain present.
